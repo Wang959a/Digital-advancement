@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>松江数字政务每日简报</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-section">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" rx="8" fill="#1A56DB"/>
+                        <path d="M10 20L16 26L30 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="title-group">
+                    <h1>松江数字政务每日简报</h1>
+                    <p class="subtitle">聚焦数据局动态 · 追踪数字出海趋势 · 服务松江发展</p>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="date-display">
+                    <span class="date" id="currentDate"></span>
+                    <span class="weekday" id="currentWeekday"></span>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <a href="#bureau-dynamics" class="nav-item active">司局动态</a>
+            <a href="#digital-global" class="nav-item">数字出海</a>
+            <a href="#songjiang-news" class="nav-item">松江要闻</a>
+        </nav>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="main-content">
+        <!-- 板块一：司局动态 -->
+        <section id="bureau-dynamics" class="section">
+            <div class="section-header">
+                <div class="section-title">
+                    <span class="icon">📊</span>
+                    <h2>司局动态</h2>
+                </div>
+                <p class="section-desc">聚焦国家数据局、上海市数据局及上海16个区数据局最新动态</p>
+            </div>
+
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="all">全部</button>
+                <button class="tab-btn" data-tab="national">国家数据局</button>
+                <button class="tab-btn" data-tab="shanghai">上海市数据局</button>
+                <button class="tab-btn" data-tab="districts">各区数据局</button>
+            </div>
+
+            <div class="news-grid" id="bureauNews">
+                <!-- 内容将通过JavaScript动态加载 -->
+            </div>
+        </section>
+
+        <!-- 板块二：数字出海 -->
+        <section id="digital-global" class="section">
+            <div class="section-header">
+                <div class="section-title">
+                    <span class="icon">🌐</span>
+                    <h2>数字出海</h2>
+                </div>
+                <p class="section-desc">追踪全国数字出海最新动态，提供松江产业出海思路</p>
+            </div>
+
+            <div class="digital-global-layout">
+                <!-- 全国动态 -->
+                <div class="main-column">
+                    <h3 class="subsection-title">全国数字出海动态</h3>
+                    <div class="timeline" id="digitalGlobalNews">
+                        <!-- 内容将通过JavaScript动态加载 -->
+                    </div>
+                </div>
+
+                <!-- 松江思路推荐 -->
+                <div class="sidebar-column">
+                    <div class="strategy-card" id="strategyCard">
+                        <!-- 内容将通过JavaScript动态加载 -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 板块三：松江要闻 -->
+        <section id="songjiang-news" class="section">
+            <div class="section-header">
+                <div class="section-title">
+                    <span class="icon">🏛️</span>
+                    <h2>松江要闻</h2>
+                </div>
+                <p class="section-desc">聚焦松江区重大项目、委办动态、街镇要闻</p>
+            </div>
+
+            <div class="songjiang-tabs">
+                <button class="songjiang-tab active" data-panel="projects">重大项目</button>
+                <button class="songjiang-tab" data-panel="departments">委办动态</button>
+                <button class="songjiang-tab" data-panel="towns">街镇联播</button>
+            </div>
+
+            <!-- 重大项目面板 -->
+            <div class="songjiang-panel active" id="projects">
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- 内容将通过JavaScript动态加载 -->
+                </div>
+            </div>
+
+            <!-- 委办动态面板 -->
+            <div class="songjiang-panel" id="departments">
+                <div class="departments-list" id="departmentsList">
+                    <!-- 内容将通过JavaScript动态加载 -->
+                </div>
+            </div>
+
+            <!-- 街镇联播面板 -->
+            <div class="songjiang-panel" id="towns">
+                <div class="towns-grid" id="townsGrid">
+                    <!-- 内容将通过JavaScript动态加载 -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 底部 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <p class="copyright">© 2026 松江数字政务每日简报</p>
+                <p class="disclaimer">数据来源：各级政府官方网站 · 每日自动更新</p>
+            </div>
+            <div class="footer-right">
+                <p class="update-time" id="updateTime">更新时间：加载中...</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
